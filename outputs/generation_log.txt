@@ -1,0 +1,7 @@
+seed = 4104
+readings requested = 51
+rows written to raw_data.csv = 53
+rows kept in data.csv = 51
+rows dropped by cleaning = 2
+missing readings = 1 at [105.0]
+step = 5 min, span = 0..250 min
